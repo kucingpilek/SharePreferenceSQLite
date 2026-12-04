@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true" android:background="#FAF7FC"
+    android:clipToPadding="false">
+    <LinearLayout android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp"
+        android:focusableInTouchMode="true">
+        <LinearLayout android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_primary"
+            android:padding="22dp" android:layout_marginBottom="18dp">
+            <TextView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="FSTI /
+ACCOUNT" android:textSize="13sp" android:textColor="#FFFFFF"
+                android:textStyle="bold" android:layout_marginTop="4dp" />
+            <TextView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Edit
+Profil" android:textSize="32sp" android:textColor="#FFFFFF"
+                android:textStyle="bold" android:layout_marginTop="4dp" />
+            <TextView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Perbarui
+informasi akun" android:textSize="15sp"
+                android:textColor="#FFFFFF" android:layout_marginBottom="16dp"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+        <ImageView android:id="@+id/avatar"
+            android:layout_width="104dp" android:layout_height="104dp"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/bg_avatar"
+            android:src="@drawable/ic_user" android:scaleType="centerCrop"
+            android:contentDescription="Foto profil"
+            android:layout_marginBottom="10dp" />
+        <Button android:id="@+id/photo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal" android:text="Pilih
+/ crop foto" android:textAllCaps="false"
+            android:drawableStart="@drawable/ic_camera"
+            android:drawablePadding="8dp"
+            android:background="@drawable/bg_input"
+            android:backgroundTint="@null" android:textColor="#6524A5"
+            android:padding="12dp" />
+        <TextView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Nama
+lengkap" android:textSize="14sp" android:textColor="#172033"
+            android:textStyle="bold" android:layout_marginTop="16dp" />
+        <EditText android:id="@+id/nama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="54dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_input" android:padding="14dp"
+            android:hint="Nama lengkap" android:textColor="#172033"
+            android:textColorHint="#64748B"
+            android:inputType="textPersonName" android:singleLine="true"
+            android:drawableStart="@drawable/ic_user"
+            android:drawablePadding="12dp" android:textSize="16sp"
+            android:imeOptions="actionNext" />
+        <TextView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Email"
+            android:textSize="14sp" android:textColor="#172033"
+            android:textStyle="bold" android:layout_marginTop="16dp" />
+        <EditText android:id="@+id/email"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="54dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_input" android:padding="14dp"
+            android:hint="Email" android:textColor="#172033"
+            android:textColorHint="#64748B"
+            android:inputType="textEmailAddress" android:singleLine="true"
+            android:drawableStart="@drawable/ic_mail"
+            android:drawablePadding="12dp" android:textSize="16sp"
+            android:imeOptions="actionNext" />
+        <TextView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Username"
+            android:textSize="14sp" android:textColor="#172033"
+            android:textStyle="bold" android:layout_marginTop="16dp" />
+        <EditText android:id="@+id/username"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="54dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_input" android:padding="14dp"
+            android:hint="Username" android:textColor="#172033"
+            android:textColorHint="#64748B" android:inputType="text"
+            android:singleLine="true"
+            android:drawableStart="@drawable/ic_user"
+            android:drawablePadding="12dp" android:textSize="16sp"
+            android:imeOptions="actionNext" />
+        <Button android:id="@+id/submit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="52dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_primary"
+            android:backgroundTint="@null" android:textColor="#FFFFFF"
+            android:textAllCaps="false" android:text="Simpan perubahan"
+            android:drawableStart="@drawable/ic_check_white"
+            android:drawablePadding="12dp" android:padding="16dp"
+            android:textSize="15sp" />
+        <Button android:id="@+id/link"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="52dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_input"
+            android:backgroundTint="@null" android:textColor="#6524A5"
+            android:textAllCaps="false" android:text="Kembali"
+            android:drawableStart="@drawable/ic_arrow"
+            android:drawablePadding="12dp" android:padding="16dp"
+            android:textSize="15sp" />
+    </LinearLayout>
+</ScrollView>

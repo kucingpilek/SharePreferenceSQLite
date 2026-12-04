@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true" android:background="#FAF7FC"
+    android:clipToPadding="false">
+    <LinearLayout android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp"
+        android:focusableInTouchMode="true">
+        <LinearLayout android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_primary"
+            android:padding="22dp" android:layout_marginBottom="18dp">
+            <TextView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="FSTI /
+ACCOUNT" android:textSize="13sp" android:textColor="#FFFFFF"
+                android:textStyle="bold" android:layout_marginTop="4dp" />
+            <TextView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Dashboard"
+                android:textSize="32sp" android:textColor="#FFFFFF"
+                android:textStyle="bold" android:layout_marginTop="4dp" />
+            <TextView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Informasi
+akun pengguna" android:textSize="15sp"
+                android:textColor="#FFFFFF" android:layout_marginBottom="16dp"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+        <ImageView android:id="@+id/avatar"
+            android:layout_width="104dp" android:layout_height="104dp"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/bg_avatar"
+            android:src="@drawable/ic_user" android:scaleType="centerCrop"
+            android:contentDescription="Foto profil"
+            android:layout_marginBottom="10dp" />
+        <TextView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text=""
+            android:textSize="18sp" android:textColor="#172033"
+            android:id="@+id/profile"
+            android:background="@drawable/bg_card" android:padding="20dp"
+            />
+        <Button android:id="@+id/submit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="52dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_primary"
+            android:backgroundTint="@null" android:textColor="#FFFFFF"
+            android:textAllCaps="false" android:text="Edit Profil"
+            android:drawableStart="@drawable/ic_edit_white"
+            android:drawablePadding="12dp" android:padding="16dp"
+            android:textSize="15sp" />
+        <Button android:id="@+id/link"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="52dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_danger"
+            android:backgroundTint="@null" android:textColor="#6524A5"
+            android:textAllCaps="false" android:text="Logout"
+            android:drawableStart="@drawable/ic_logout"
+            android:drawablePadding="12dp" android:padding="16dp"
+            android:textSize="15sp" />
+    </LinearLayout>
+</ScrollView>

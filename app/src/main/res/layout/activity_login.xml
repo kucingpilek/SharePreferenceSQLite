@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true" android:background="#FAF7FC"
+    android:clipToPadding="false">
+    <LinearLayout android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp"
+        android:focusableInTouchMode="true">
+        <LinearLayout android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_primary"
+            android:padding="22dp" android:layout_marginBottom="18dp">
+            <TextView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="FSTI /
+ACCOUNT" android:textSize="13sp" android:textColor="#FFFFFF"
+                android:textStyle="bold" android:layout_marginTop="4dp" />
+            <TextView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Login"
+                android:textSize="32sp" android:textColor="#FFFFFF"
+                android:textStyle="bold" android:layout_marginTop="4dp" />
+            <TextView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Selamat
+datang kembali" android:textSize="15sp"
+                android:textColor="#FFFFFF" android:layout_marginBottom="16dp"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+        <TextView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Username
+atau email" android:textSize="14sp"
+            android:textColor="#172033" android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+        <EditText android:id="@+id/username"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="54dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_input" android:padding="14dp"
+            android:hint="Username atau email" android:textColor="#172033"
+            android:textColorHint="#64748B"
+            android:inputType="textEmailAddress" android:singleLine="true"
+            android:drawableStart="@drawable/ic_user"
+            android:drawablePadding="12dp" android:textSize="16sp"
+            android:imeOptions="actionNext" />
+        <TextView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Password"
+            android:textSize="14sp" android:textColor="#172033"
+            android:textStyle="bold" android:layout_marginTop="16dp" />
+        <EditText android:id="@+id/password"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="54dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_input" android:padding="14dp"
+            android:hint="Password" android:textColor="#172033"
+            android:textColorHint="#64748B"
+            android:inputType="textPassword" android:singleLine="true"
+            android:drawableStart="@drawable/ic_lock"
+            android:drawablePadding="12dp" android:textSize="16sp"
+            android:imeOptions="actionDone" />
+        <CheckBox android:id="@+id/show_password"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Tampilkan
+password" android:textColor="#6524A5" />
+        <Button android:id="@+id/submit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="52dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_primary"
+            android:backgroundTint="@null" android:textColor="#FFFFFF"
+            android:textAllCaps="false" android:text="Masuk"
+            android:drawableStart="@drawable/ic_arrow_white"
+            android:drawablePadding="12dp" android:padding="16dp"
+            android:textSize="15sp" />
+        <Button android:id="@+id/link"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="52dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_input"
+            android:backgroundTint="@null" android:textColor="#6524A5"
+            android:textAllCaps="false" android:text="Belum punya akun?
+Daftar" android:drawableStart="@drawable/ic_arrow"
+            android:drawablePadding="12dp" android:padding="16dp"
+            android:textSize="15sp" />
+    </LinearLayout>
+</ScrollView>
